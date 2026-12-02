@@ -1,0 +1,9 @@
+import{E as e,S as t,Z as n,_ as r,_t as i,ht as a,v as o,x as s,z as c}from"./modules/shiki-DHt5b-0d.js";import{n as l,t as u}from"./slidev/context-CBFjxUwK.js";import{t as d}from"./slidev/VClicks-DkMgv-Do.js";import{t as f}from"./slidev/default-CE65vV5o.js";var p={__name:`LC-03.portrait.md__slidev_85`,setup(p){let{$slidev:m,$nav:h,$clicksContext:g,$clicks:_,$page:v,$renderContext:y,$frontmatter:b}=l();return g.setup(),(l,p)=>{let m=d;return c(),o(f,i(e(a(u)(a(b),84))),{default:n(()=>[p[1]||=r(`h1`,null,`Rifà solo il necessario`,-1),p[2]||=r(`pre`,{class:`pajc-console`,style:{"font-size":`0.76rem`,"line-height":`1.4`}},`$ make
+make: \`bin/main' is up to date.
+$ touch src/coda.c && make
+gcc -Iinclude -std=c17 -Wall -Wextra -Werror -g -c -o obj/coda.o src/coda.c
+gcc -std=c17 -Wall -Wextra -Werror -g -o bin/main obj/main.o obj/coda.o obj/archivio.o
+$ touch include/archivio.h && make
+gcc -Iinclude -std=c17 -Wall -Wextra -Werror -g -c -o obj/main.o src/main.c
+gcc -Iinclude -std=c17 -Wall -Wextra -Werror -g -c -o obj/archivio.o src/archivio.c
+gcc -std=c17 -Wall -Wextra -Werror -g -o bin/main obj/main.o obj/coda.o obj/archivio.o`,-1),t(m,null,{default:n(()=>[...p[0]||=[r(`ul`,null,[r(`li`,null,[r(`code`,null,`make`),s(` confronta le `),r(`strong`,null,`date`),s(`: un bersaglio più vecchio di una sua dipendenza va rifatto, e così chi dipende da lui`)]),r(`li`,null,[s(`qui le dipendenze dagli header sono scritte a mano; `),r(`code`,null,`gcc -MMD -MP`),s(` le fa scrivere al compilatore: è il `),r(`code`,null,`Makefile`),s(` di `),r(`code`,null,`risorse/progetto-c`)])],-1)]]),_:1})]),_:1},16)}}};export{p as default};

@@ -1,0 +1,7 @@
+import{E as e,S as t,Z as n,_ as r,_t as i,ht as a,v as o,x as s,z as c}from"./modules/shiki-DHt5b-0d.js";import{n as l,t as u}from"./slidev/context-CBFjxUwK.js";import{t as d}from"./slidev/VClicks-CHRQC4B6.js";import{t as f}from"./slidev/default-CE65vV5o.js";var p={__name:`LC-03.web.md__slidev_21`,setup(p){let{$slidev:m,$nav:h,$clicksContext:g,$clicks:_,$page:v,$renderContext:y,$frontmatter:b}=l();return g.setup(),(l,p)=>{let m=d;return c(),o(f,i(e(a(u)(a(b),20))),{default:n(()=>[p[1]||=r(`h1`,null,`Il giro, dal vivo`,-1),p[2]||=r(`pre`,{class:`pajc-console`,style:{"font-size":`0.86rem`,"line-height":`1.4`}},`$ make bin/coda && ./bin/coda
+all'inizio     testa=0 n=0  [ .       .       .       .      ]
+tre arrivi     testa=0 n=3  [ Greta   Loretta Nami    .      ]
+due serviti    testa=2 n=1  [ .       .       Nami    .      ]
+altri tre      testa=2 n=4  [ Greta   Loretta Nami    Max    ]
+un settimo: piena
+escono: Nami Max Greta Loretta`,-1),t(m,null,{default:n(()=>[...p[0]||=[r(`ul`,null,[r(`li`,null,[s(`nell’array si legge `),r(`code`,null,`Greta Loretta Nami Max`),s(`; `),r(`strong`,null,`escono`),s(),r(`code`,null,`Nami Max Greta Loretta`),s(`: l’ordine di arrivo`)]),r(`li`,null,[s(`piena: qui si rifiuta. Le alternative: `),r(`strong`,null,`crescere`),s(`, oppure `),r(`strong`,null,`sovrascrivere il più vecchio`),s(` e tenere gli ultimi N`)])],-1)]]),_:1})]),_:1},16)}}};export{p as default};

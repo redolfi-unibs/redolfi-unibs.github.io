@@ -1,0 +1,7 @@
+import{E as e,S as t,Z as n,_ as r,_t as i,ht as a,v as o,x as s,z as c}from"./modules/shiki-DHt5b-0d.js";import{n as l,t as u}from"./slidev/context-CBFjxUwK.js";import{t as d}from"./slidev/VClicks-DkMgv-Do.js";import{t as f}from"./slidev/default-CE65vV5o.js";var p={__name:`LC-03.portrait.md__slidev_80`,setup(p){let{$slidev:m,$nav:h,$clicksContext:g,$clicks:_,$page:v,$renderContext:y,$frontmatter:b}=l();return g.setup(),(l,p)=>{let m=d;return c(),o(f,i(e(a(u)(a(b),79))),{default:n(()=>[p[1]||=r(`h1`,null,`La struttura del progetto`,-1),p[2]||=r(`pre`,{class:`pajc-console`,style:{"font-size":`0.86rem`,"line-height":`1.45`}},`LezC03-Progetto/
+├── Makefile
+├── include/    coda.h  archivio.h  messaggio.h     le interfacce
+├── src/        coda.c  archivio.c  main.c          le implementazioni
+├── tests/      test_coda.c                         le prove
+├── obj/        *.o                                 si rifà
+└── bin/        main  test_coda                     si rifà`,-1),t(m,null,{default:n(()=>[...p[0]||=[r(`ul`,null,[r(`li`,null,[s(`ciò che scrivete (`),r(`code`,null,`src`),s(`, `),r(`code`,null,`include`),s(`, `),r(`code`,null,`tests`),s(`) è separato da ciò che `),r(`strong`,null,`si rigenera`),s(` (`),r(`code`,null,`obj`),s(`, `),r(`code`,null,`bin`),s(`): quello non va nel repository`)]),r(`li`,null,[s(`un modulo si prova da solo: `),r(`code`,null,`test_coda`),s(` è un altro `),r(`code`,null,`main`),s(`, collegato con `),r(`code`,null,`coda.o`),s(` e basta`)])],-1)]]),_:1})]),_:1},16)}}};export{p as default};
